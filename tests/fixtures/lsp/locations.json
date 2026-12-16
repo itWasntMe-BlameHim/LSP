@@ -1,0 +1,10 @@
+[
+  {
+    "uri": "file:///C:/Workspace/Repo/src/Pessoa.cs",
+    "range": { "start": { "line": 4, "character": 22 }, "end": { "line": 4, "character": 26 } }
+  },
+  {
+    "uri": "file:///C:/Workspace/Repo/src/PessoaServico.cs",
+    "range": { "start": { "line": 14, "character": 30 }, "end": { "line": 14, "character": 34 } }
+  }
+]

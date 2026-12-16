@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Pessoa",
+    "kind": 5,
+    "location": {
+      "uri": "file:///C:/Workspace/Repo/src/Pessoa.cs",
+      "range": { "start": { "line": 2, "character": 17 }, "end": { "line": 2, "character": 23 } }
+    }
+  },
+  {
+    "name": "PessoaServico",
+    "kind": 5,
+    "location": {
+      "uri": "file:///C:/Workspace/Repo/src/PessoaServico.cs",
+      "range": { "start": { "line": 9, "character": 17 }, "end": { "line": 9, "character": 30 } }
+    }
+  },
+  {
+    "name": "PessoaId",
+    "kind": 7,
+    "location": {
+      "uri": "file:///C:/Workspace/Repo/src/Pessoa.cs",
+      "range": { "start": { "line": 11, "character": 19 }, "end": { "line": 11, "character": 27 } }
+    }
+  }
+]
